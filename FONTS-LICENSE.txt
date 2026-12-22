@@ -1,0 +1,2 @@
+Fonts on this site: Newsreader (Production Type), Inter (Rasmus Andersson) and JetBrains Mono (JetBrains).
+All three are licensed under the SIL Open Font License 1.1: https://openfontlicense.org
