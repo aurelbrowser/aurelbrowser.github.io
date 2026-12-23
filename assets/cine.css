@@ -280,3 +280,11 @@ body.cine .page-hero::after{background:radial-gradient(circle,rgba(166,188,246,.
 .cn-h1 .cn-ln:nth-child(2) > *{background-image:linear-gradient(90deg,#A6BCF6,#F5F2EC 45%,#E6DAC3 70%,#A6BCF6) !important}
 .cn-words .w.hl.on,body.cine .page-hero h1 em,body.cine .cn-ch h2 em,body.cine .chapter h2 em,body.cine .sec-head h2 em,body.cine h2 em{background-image:linear-gradient(90deg,#A6BCF6,#F5F2EC 60%,#E6DAC3) !important}
 body.cine .chapter .num{background-image:linear-gradient(135deg,#A6BCF6,#3C5FD8) !important}
+/* italic gradient words: never clip the overhang */
+body.cine :is(.page-hero h1,.cn-ch h2,.chapter h2,.sec-head h2,h2,.cn-h1) em,.cn-h1 .cn-ln:nth-child(2) > *{padding:0 .14em .06em .1em !important;margin:0 -.1em 0 -.06em !important;-webkit-box-decoration-break:clone;box-decoration-break:clone;overflow:visible !important}
+.cn-h1 .cn-ln{padding:0 .16em .1em !important;margin:0 -.16em !important}
+/* privacy page: link to the legal pages */
+.pv-legal{display:inline-flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin-top:26px;padding:8px 8px 8px 18px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);font-size:14.5px;color:rgba(238,240,246,.7)}
+.pv-legal a{padding:8px 16px;border-radius:999px;background:rgba(166,188,246,.14);color:#A6BCF6;text-decoration:none;font-weight:600;transition:background .2s}
+.pv-legal a:hover{background:rgba(166,188,246,.26)}
+.lg-doc h2{color:#A6BCF6 !important}
