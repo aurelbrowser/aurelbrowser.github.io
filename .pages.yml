@@ -1,0 +1,164 @@
+# Pages CMS: edit the Aurel website without code at https://app.pagescms.org
+# Every Save commits to GitHub, then the "Build site" action rebuilds the pages (about a minute).
+content:
+  - name: site
+    label: Aurel website
+    type: file
+    path: _src/content.json
+    fields:
+      - name: style
+        label: Colours
+        type: object
+        fields:
+          - name: headline_color
+            label: Headline colour
+            type: select
+            options:
+              values:
+                - { value: white, label: "White" }
+                - { value: cream, label: "Cream (Alabaster)" }
+                - { value: sand, label: "Sand" }
+                - { value: halo, label: "Halo blue" }
+          - name: accent_style
+            label: Italic accent words (like “One calm browser.”)
+            type: select
+            options:
+              values:
+                - { value: halo-cream, label: "Halo blue to cream (fade)" }
+                - { value: halo-cobalt, label: "Halo blue to cobalt (fade)" }
+                - { value: sand-cream, label: "Sand to cream (fade)" }
+                - { value: halo, label: "Halo blue" }
+                - { value: cobalt, label: "Cobalt" }
+                - { value: sand, label: "Sand" }
+                - { value: cream, label: "Cream (Alabaster)" }
+                - { value: white, label: "White" }
+          - name: button_color
+            label: Button colour
+            type: select
+            options:
+              values:
+                - { value: cobalt, label: "Cobalt" }
+                - { value: halo, label: "Halo blue" }
+                - { value: slate, label: "Slate" }
+      - name: contact_email
+        label: Contact email (shown on the legal page and feedback box)
+        type: string
+      - name: home
+        label: Home page
+        type: object
+        fields:
+          - { name: pill, label: "Small pill above the headline", type: string }
+          - { name: headline, label: "Headline", type: string }
+          - { name: headline_accent, label: "Headline, italic part", type: string }
+          - { name: intro, label: "Intro text", type: text }
+          - { name: ticker_features, label: "Scrolling banner (feature names)", type: string, list: true }
+          - { name: ticker_lines, label: "Scrolling banner (italic lines)", type: string, list: true }
+          - name: stats
+            label: Big numbers
+            type: object
+            list: true
+            fields:
+              - { name: number, label: "Number", type: number }
+              - { name: before, label: "Before the number (like $)", type: string }
+              - { name: after, label: "After the number (like %)", type: string }
+              - { name: label, label: "Label", type: string }
+          - name: end
+            label: Waitlist section at the bottom
+            type: object
+            fields:
+              - { name: headline, label: "Headline", type: string }
+              - { name: headline_accent, label: "Headline, italic part", type: string }
+              - { name: text, label: "Text", type: string }
+      - name: faq
+        label: Questions (FAQ)
+        type: object
+        list: true
+        fields:
+          - { name: question, label: "Question", type: string }
+          - { name: answer, label: "Answer", type: text }
+      - name: whats_next
+        label: What’s next page
+        type: object
+        fields:
+          - name: just_shipped
+            label: Just shipped
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "Title", type: string }
+              - { name: text, label: "Description", type: string }
+          - name: up_next
+            label: Up next
+            type: object
+            list: true
+            fields:
+              - { name: title, label: "Title", type: string }
+              - { name: text, label: "Description", type: string }
+      - name: pages
+        label: Page headings
+        type: object
+        fields:
+          - name: browser
+            label: Browser page
+            type: object
+            fields:
+              - { name: label, label: "Small label", type: string }
+              - { name: headline, label: "Headline", type: string }
+              - { name: headline_accent, label: "Headline, italic part", type: string }
+              - { name: intro, label: "Intro text", type: text }
+          - name: study
+            label: Study page
+            type: object
+            fields:
+              - { name: label, label: "Small label", type: string }
+              - { name: headline, label: "Headline", type: string }
+              - { name: headline_accent, label: "Headline, italic part", type: string }
+              - { name: intro, label: "Intro text", type: text }
+          - name: tv
+            label: Aurel TV page
+            type: object
+            fields:
+              - { name: label, label: "Small label", type: string }
+              - { name: headline, label: "Headline", type: string }
+              - { name: headline_accent, label: "Headline, italic part", type: string }
+              - { name: intro, label: "Intro text", type: text }
+          - name: work
+            label: Work page
+            type: object
+            fields:
+              - { name: label, label: "Small label", type: string }
+              - { name: headline, label: "Headline", type: string }
+              - { name: headline_accent, label: "Headline, italic part", type: string }
+              - { name: intro, label: "Intro text", type: text }
+          - name: privacy
+            label: Privacy page
+            type: object
+            fields:
+              - { name: label, label: "Small label", type: string }
+              - { name: headline, label: "Headline", type: string }
+              - { name: headline_accent, label: "Headline, italic part", type: string }
+              - { name: intro, label: "Intro text", type: text }
+          - name: health
+            label: Health page
+            type: object
+            fields:
+              - { name: label, label: "Small label", type: string }
+              - { name: headline, label: "Headline", type: string }
+              - { name: headline_accent, label: "Headline, italic part", type: string }
+              - { name: intro, label: "Intro text", type: text }
+          - name: legal
+            label: Legal page
+            type: object
+            fields:
+              - { name: label, label: "Small label", type: string }
+              - { name: headline, label: "Headline", type: string }
+              - { name: headline_accent, label: "Headline, italic part", type: string }
+              - { name: intro, label: "Intro text", type: text }
+          - name: next
+            label: What’s next page
+            type: object
+            fields:
+              - { name: label, label: "Small label", type: string }
+              - { name: headline, label: "Headline", type: string }
+              - { name: headline_accent, label: "Headline, italic part", type: string }
+              - { name: intro, label: "Intro text", type: text }

@@ -1,0 +1,223 @@
+{
+  "style": {
+    "headline_color": "white",
+    "accent_style": "halo-cream",
+    "button_color": "cobalt"
+  },
+  "contact_email": "aurelbrowser@gmail.com",
+  "home": {
+    "pill": "Coming soon to Mac · Free",
+    "headline": "Everything in your head.",
+    "headline_accent": "One calm browser.",
+    "intro": "Aurel is the browser built for students. Your classes, every assignment, your grades and the mail from teachers, on one beautiful page. Then it plans your week.",
+    "ticker_features": [
+      "Your Home",
+      "Ask Aurel",
+      "Plan My Week",
+      "Spaces",
+      "Focus mode",
+      "Grades & the final",
+      "Smart Mail",
+      "Split View",
+      "Page Watch",
+      "Business Hub",
+      "Invoices",
+      "Aurel Widget",
+      "Apple Reminders sync",
+      "Aurel TV",
+      "Citations",
+      "Screen Time",
+      "Tab Sets",
+      "Touch ID lock",
+      "Reader Mode",
+      "Catch me up",
+      "Claude sidebar",
+      "Seasonal themes"
+    ],
+    "ticker_lines": [
+      "your week, in one view.",
+      "3 things due. 1 you can finish before lunch.",
+      "47 tabs is a lot. here’s one.",
+      "school stays in school. life stays in life.",
+      "open Aurel and know exactly what to do next.",
+      "your digital desk, finally cleared."
+    ],
+    "stats": [
+      {
+        "number": 1,
+        "before": "",
+        "after": "",
+        "label": "Page for every class"
+      },
+      {
+        "number": 0,
+        "before": "$",
+        "after": "",
+        "label": "Free"
+      },
+      {
+        "number": 0,
+        "before": "",
+        "after": "",
+        "label": "Missed assignments"
+      },
+      {
+        "number": 100,
+        "before": "",
+        "after": "%",
+        "label": "Of your data stays on your Mac"
+      }
+    ],
+    "end": {
+      "headline": "Clear your desk.",
+      "headline_accent": "Join the waitlist.",
+      "text": "One email when Aurel is ready. No spam, ever."
+    }
+  },
+  "faq": [
+    {
+      "question": "When is Aurel coming out?",
+      "answer": "Soon. We’re polishing it now. Join the waitlist and you’ll be one of the first to get it. We’ll send one email when it’s ready."
+    },
+    {
+      "question": "How much will it cost?",
+      "answer": "Nothing. Aurel is free."
+    },
+    {
+      "question": "Does it work on Windows or iPhone?",
+      "answer": "Aurel is built for Mac first. Your to-dos and big dates already reach your iPhone through Apple Reminders and Apple Calendar."
+    },
+    {
+      "question": "What is Aurel TV?",
+      "answer": "Aurel TV is a calm home screen for Google TV that shows your day, your to-dos and your Focus sessions from Aurel on the big screen. It’s in early testing."
+    },
+    {
+      "question": "Do I need Edsby or Google Classroom?",
+      "answer": "No. They’re optional. Aurel works great as an everyday browser, and gets smarter as you connect your accounts."
+    },
+    {
+      "question": "Can I use Aurel for work or my own business?",
+      "answer": "Yes. Flip any Space to Work and its Home shows meetings instead of classes. The Business Hub handles clients, jobs, invoices and expenses."
+    },
+    {
+      "question": "Will my websites work normally?",
+      "answer": "Yes. Aurel runs on the same engine as Chrome, so the sites you use every day work just like you’re used to, Google Meet and screen sharing included."
+    }
+  ],
+  "pages": {
+    "browser": {
+      "label": "01 · Aurel for Mac",
+      "headline": "A browser that",
+      "headline_accent": "knows your day.",
+      "intro": "Aurel opens websites like any browser. The difference is everything around them: a Home that briefs you, an address bar that answers you, and tabs that tidy themselves."
+    },
+    "study": {
+      "label": "02 · Study",
+      "headline": "Your week,",
+      "headline_accent": "sorted.",
+      "intro": "3 things due. 1 you can finish before lunch. Aurel finds every assignment, plans when you’ll do it, and helps you actually sit down and start."
+    },
+    "tv": {
+      "label": "03 · Aurel TV · in early testing",
+      "headline": "Your TV, as calm as",
+      "headline_accent": "your desk.",
+      "intro": "Aurel TV is a quiet home screen for Google TV. No ads, no rows of things you didn’t ask for. Just the time, the sky outside, your day from Aurel, and your apps."
+    },
+    "work": {
+      "label": "04 · Aurel for work",
+      "headline": "Run your business",
+      "headline_accent": "from a tab.",
+      "intro": "Snow clearing, tutoring, lessons, a side hustle. The Business Hub keeps your clients, jobs and money in one place, with no extra apps to juggle. Type “business” to open it."
+    },
+    "privacy": {
+      "label": "05 · Privacy",
+      "headline": "Your day stays",
+      "headline_accent": "on your Mac.",
+      "intro": "Aurel doesn’t have servers that store your stuff. Your schedule, mail, notes, marks, clients and sign-ins live on your computer, not ours."
+    },
+    "health": {
+      "label": "Health",
+      "headline": "Take care of",
+      "headline_accent": "you, too.",
+      "intro": "School is a lot. Aurel keeps an eye on the basics, like water, sleep, habits and how you feel, right next to your homework, in a tap or two."
+    },
+    "legal": {
+      "label": "Legal",
+      "headline": "Plain words,",
+      "headline_accent": "no surprises.",
+      "intro": "Our Privacy Policy and Terms of Use for the Aurel app and this website. The short version: your stuff stays on your Mac."
+    },
+    "next": {
+      "label": "Coming next",
+      "headline": "What’s new,",
+      "headline_accent": "and what’s next.",
+      "intro": "Aurel gets better every week. Here’s what just landed, what we’re working on, and a box to tell us what you want."
+    }
+  },
+  "whats_next": {
+    "just_shipped": [
+      {
+        "title": "Five all-new Homes",
+        "text": "Studio, Spotlight, Board, Widgets and Journal. Pick the one that fits your day."
+      },
+      {
+        "title": "Edit Home",
+        "text": "Turn sections on or off and drag them into your order."
+      },
+      {
+        "title": "A clearer toolbar",
+        "text": "A real search box, tabs with names, and a smarter full screen."
+      },
+      {
+        "title": "Smoother taps",
+        "text": "Tapping water, habits or a to-do changes just that spot. No flash."
+      },
+      {
+        "title": "Plan my week",
+        "text": "Study blocks booked around your real classes and due dates."
+      },
+      {
+        "title": "Grades & the final",
+        "text": "Your average, and exactly what you need on the final."
+      },
+      {
+        "title": "Catch me up",
+        "text": "Back from a sick day? See what you missed and what’s next."
+      },
+      {
+        "title": "Health, on its own page",
+        "text": "Water, sleep, habits and mood, a tap or two away."
+      },
+      {
+        "title": "A new desktop widget",
+        "text": "Everything, Today, Health or Week, in small, medium or large. Tick things off right from your desktop."
+      }
+    ],
+    "up_next": [
+      {
+        "title": "Aurel Intelligence",
+        "text": "Meeting summaries, ask any page a question, and study kits."
+      },
+      {
+        "title": "Edsby marks",
+        "text": "Your Edsby marks flowing straight into your grade tracker."
+      },
+      {
+        "title": "Your 2027 in Aurel",
+        "text": "Goals split into small steps across the year, a year view and a vision board."
+      },
+      {
+        "title": "Brain dump",
+        "text": "Say or type what’s on your mind, and Aurel sorts it into your week."
+      },
+      {
+        "title": "A letter to future you",
+        "text": "Write it now, open it at the end of the year."
+      },
+      {
+        "title": "Easy setup for friends",
+        "text": "Get Aurel running on a friend’s Mac in a minute."
+      }
+    ]
+  }
+}
