@@ -276,3 +276,7 @@ body.cine .page-hero::after{background:radial-gradient(circle,rgba(166,188,246,.
 .lg-table th,.lg-table td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.06);color:rgba(238,240,246,.72)}
 .lg-table th{color:#fff;font-weight:600;background:rgba(255,255,255,.04)}
 .lg-table tr:last-child td{border-bottom:0}
+/* brand gradients for headline text (halo → alabaster) */
+.cn-h1 .cn-ln:nth-child(2) > *{background-image:linear-gradient(90deg,#A6BCF6,#F5F2EC 45%,#E6DAC3 70%,#A6BCF6) !important}
+.cn-words .w.hl.on,body.cine .page-hero h1 em,body.cine .cn-ch h2 em,body.cine .chapter h2 em,body.cine .sec-head h2 em,body.cine h2 em{background-image:linear-gradient(90deg,#A6BCF6,#F5F2EC 60%,#E6DAC3) !important}
+body.cine .chapter .num{background-image:linear-gradient(135deg,#A6BCF6,#3C5FD8) !important}
