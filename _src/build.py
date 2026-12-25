@@ -95,7 +95,7 @@ def signup(label='Get early access', note=True):
 
 def cta(title='Be first to try Aurel.', text='Join the waitlist. We’ll send one email when it’s ready.'):
     return f'''<section class="rule"><div class="wrap cta">
-  <img class="mark" src="assets/img/mark-halo.svg" alt="">
+  <img class="mark" src="assets/img/aurel-mark.svg" alt="">
   <h2>{title}</h2><p class="lede">{text}</p>{signup()}
 </div></section>'''
 
@@ -142,7 +142,7 @@ def page(fname, title, desc, body, dark_top=False):
 <body{' class="cine"' if cine else ''}>
 <div class="draft l"></div><div class="draft r"></div>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="index.html" aria-label="Aurel home"><img src="assets/img/lockup-halo.svg" alt="Aurel" width="94" height="26"></a>
+  <a class="brand" href="index.html" aria-label="Aurel home"><img src="assets/img/aurel-lockup.svg" alt="Aurel" width="123" height="28"></a>
   <nav aria-label="Main"><ul class="tabs">{tabs}</ul></nav>
   <a class="btn sm" href="index.html#join">Join the waitlist</a>
 </div></header>
@@ -151,7 +151,7 @@ def page(fname, title, desc, body, dark_top=False):
 {splitify(body)}
 </main>
 <footer><div class="wrap">
-  <div><img src="assets/img/lockup-halo.svg" alt="Aurel" width="87" height="24"><p class="tag">Your digital desk,<br><em>finally cleared.</em></p></div>
+  <div><img src="assets/img/aurel-lockup.svg" alt="Aurel" width="123" height="28"><p class="tag">Your digital desk,<br><em>finally cleared.</em></p></div>
   <div><h5>Explore</h5><ul>{foot_tabs}</ul></div>
   <div><h5>Aurel</h5><ul><li><a href="index.html#join">Join the waitlist</a></li><li><a href="index.html#faq">Questions</a></li><li><a href="next.html">What’s next</a></li><li><a href="legal.html#privacy-policy">Privacy Policy</a></li><li><a href="legal.html#terms">Terms of Use</a></li></ul></div>
   <div><h5>Made for</h5><ul><li><a href="study.html">Students</a></li><li><a href="work.html">Small businesses</a></li><li><a href="tv.html">Your living room</a></li></ul></div>
@@ -257,7 +257,7 @@ STATIC_HOME = HOME_MOCK.replace(' rv', '').replace('<b></b>', '<b>what’s due t
 
 def _si(d): return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{d}</svg>'
 _SI = dict(home='<path d="M4 11l8-6 8 6v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/>', grid='<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>', sl='<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>', back='<path d="M15 5l-7 7 7 7"/>', fwd='<path d="M9 5l7 7-7 7"/>', rl='<path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/>', srch='<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>', chk='<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/>', spk='<path d="M12 4l1.8 4.7L18.5 10l-4.7 1.8L12 16.5l-1.8-4.7L5.5 10l4.7-1.3z"/>', bm='<path d="M7 4h10v16l-5-3.5L7 20z"/>', his='<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>', dl='<path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/>')
-_MARK = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L3.5 21h3.6L12 10.4 16.9 21h3.6z"/></svg>'
+_MARK = '<svg class="amk" viewBox="100 130 1811 1712"><path class="amk-r" d="M841 179L791 198L745 222L701 251L660 283L621 322L588 362L557 407L533 454L513 502L498 552L489 604L484 658L485 710L491 762L503 813L519 863L586 721L584 692L583 663L585 634L589 604L595 577L603 547L624 494L651 444L668 420L687 397L727 357L750 338L774 321ZM1237 321L1261 338L1284 357L1324 397L1343 420L1360 444L1387 494L1408 547L1416 577L1422 604L1426 634L1428 663L1427 692L1425 721L1492 863L1508 813L1520 762L1526 710L1527 658L1522 604L1513 552L1498 502L1478 454L1454 407L1423 362L1390 322L1351 283L1310 251L1266 222L1220 198L1170 179Z"/><path class="amk-a" d="M135,1817L891.5,207.4A126,126 0 0 1 1119.5,207.4L1876,1817L1598,1817L1385.1,1364L906.5,1364A110,110 0 0 1 906.5,1144L1281.7,1144L1005.5,556.4L413,1817Z"/></svg>'
 SC_TOP = ('<div class="sc-top">'
   '<div class="sc-r1"><div class="sc-dots"><i></i><i></i><i></i></div>'
   f'<span class="sc-brand">{_MARK}Aurel</span><span class="sc-space"><i></i>Main</span>'
@@ -337,7 +337,7 @@ home = f'''
 
 <section class="cn-compare"><div class="wrap">
   <div class="cn-ch"><span class="label">Light and dark</span><h2>Drag to switch.</h2><p>Study at 2 PM or 2 AM. Aurel comes in Light and Dark, and it follows your Mac.</p></div>
-  <div class="cn-cmp" data-cmp style="--x:50%"><div class="cn-cmp-l">{SCENE("sc-light")}</div><div class="cn-cmp-d">{SCENE()}</div><div class="cn-cmp-h"><span>⇆</span></div></div>
+  <div class="cn-cmp-wrap"><img class="archie archie-sit" src="assets/img/archie-sitting.svg" alt="Archie, the Aurel mascot, sitting on the window and waving" width="118" height="130" loading="lazy"><div class="cn-cmp" data-cmp style="--x:50%"><div class="cn-cmp-l">{SCENE("sc-light")}</div><div class="cn-cmp-d">{SCENE()}</div><div class="cn-cmp-h"><span>⇆</span></div></div></div>
 </div></section>
 
 <section class="cn-stats" data-cncount><div class="wrap cn-sgrid">
@@ -352,12 +352,12 @@ home = f'''
 <section class="cn-gal" data-gal><div class="cn-sticky"><div class="cn-gtrack"><figure class="cn-mo" style="--g:linear-gradient(135deg,#3c5fd8,#8b5cf6)"><div class="cn-mo-art"><span>Focus</span><b>25:00</b></div><figcaption><b>Focus.</b> A timer, rain sounds and nothing else.</figcaption></figure><figure class="cn-mo" style="--g:linear-gradient(135deg,#10b981,#14b8a6)"><div class="cn-mo-art"><span>Brain dump</span><b>“essay fri at 4”</b></div><figcaption><b>Brain dump.</b> Type anything. Aurel files it as a task with a date.</figcaption></figure><figure class="cn-mo" style="--g:linear-gradient(135deg,#d97757,#f4a582)"><div class="cn-mo-art"><span>Claude</span><b>Plan it with me</b></div><figcaption><b>Claude.</b> Every task has a button that writes the prompt for you.</figcaption></figure><figure class="cn-mo" style="--g:linear-gradient(135deg,#f59e0b,#ef4444)"><div class="cn-mo-art"><span>Spaces</span><b>School · Work · Life</b></div><figcaption><b>Spaces.</b> Each with its own tabs and sign-ins.</figcaption></figure><figure class="cn-mo" style="--g:linear-gradient(135deg,#0ea5e9,#6366f1)"><div class="cn-mo-art"><span>Aurel TV</span><b>Good evening.</b></div><figcaption><b>Aurel TV.</b> Your day, on the big screen.</figcaption></figure><figure class="cn-mo" style="--g:linear-gradient(135deg,#ec4899,#a855f7)"><div class="cn-mo-art"><span>Widgets</span><b>5 / 8 glasses</b></div><figcaption><b>Widgets.</b> Tap your water right on the desktop.</figcaption></figure></div></div></section>
 
 <section class="cn-end"><div class="cn-aura sm"><i></i><i></i></div><div class="wrap cta">
-  <img class="mark cn-mark" src="assets/img/mark-halo.svg" alt="">
+  <img class="mark cn-mark" src="assets/img/aurel-mark.svg" alt="">
   <h2>{E(C["home"]["end"]["headline"])}<br><em>{E(C["home"]["end"]["headline_accent"])}</em></h2><p class="lede">{E(C["home"]["end"]["text"])}</p>{signup()}
 </div></section>
 
 <section class="rule cn-faq" id="faq"><div class="wrap sec">
-  <div class="sec-head"><span class="label">FAQ</span><h2>Questions</h2></div>
+  <div class="sec-head"><img class="archie archie-faq" src="assets/img/archie-thinking.svg" alt="" width="150" height="120" loading="lazy"><span class="label">FAQ</span><h2>Questions</h2></div>
   <div class="faq">
 {FAQ()}
   </div>
@@ -499,7 +499,7 @@ study = f'''
     <div><span class="label">Focus mode</span><h2>Sit down. <em>Start.</em></h2>
       <p class="lede">Pick how long, 15 to 90 minutes or your own, and what you’re working on. Aurel blocks social media, games and video sites until it ends.</p>
       <ul class="checks"><li>Hit your daily goal to build a streak on Home</li><li>Rain, ocean or brown-noise sounds</li><li>Open those sites during class and Aurel gently reminds you where you are</li><li>Your TV switches to a full-screen Focus room</li></ul></div>
-    {FOCUS_MOCK}
+    <div class="archie-top"><img class="archie" src="assets/img/archie-focused.svg" alt="Archie with his headphones on, focused" width="112" height="116" loading="lazy">{FOCUS_MOCK}</div>
   </div>
 </div></section>
 
@@ -578,7 +578,7 @@ tv = f'''
     {card('sync', 'Always in sync', 'Tick something off on the TV and it’s done in Aurel and Apple Reminders too.')}
   </div>
 </div></section>
-<section class="dark">{cta('Want Aurel TV?', 'Join the waitlist. Aurel for Mac comes first, and waitlist members hear about Aurel TV first too.').replace('class="rule"', '').replace('mark-charcoal', 'mark-halo')}</section>
+<section class="dark">{cta('Want Aurel TV?', 'Join the waitlist. Aurel for Mac comes first, and waitlist members hear about Aurel TV first too.').replace('class="rule"', '')}</section>
 '''
 
 work = f'''

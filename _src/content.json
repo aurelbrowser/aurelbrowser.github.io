@@ -157,6 +157,14 @@
   "whats_next": {
     "just_shipped": [
       {
+        "title": "Exact final marks",
+        "text": "The final calculator shows the mark you need to one decimal, like 84.7%."
+      },
+      {
+        "title": "A steadier Focus",
+        "text": "Blocking a distracting site no longer trips Aurel up."
+      },
+      {
         "title": "Five all-new Homes",
         "text": "Studio, Spotlight, Board, Widgets and Journal. Pick the one that fits your day."
       },
@@ -194,6 +202,10 @@
       }
     ],
     "up_next": [
+      {
+        "title": "Aurel for iPhone",
+        "text": "Your day, synced with your Mac, plus quick capture and Lock Screen widgets."
+      },
       {
         "title": "Aurel Intelligence",
         "text": "Meeting summaries, ask any page a question, and study kits."
